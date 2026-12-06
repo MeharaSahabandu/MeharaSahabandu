@@ -14,26 +14,32 @@
 
 <br/>
 
-```console
-mehara@prod:~$ kubectl get pods --all-namespaces
+<div align="center">
 
-NAMESPACE    PODS                                                              STATUS
-languages    javascript  typescript  java  python  c  c++  php                 7/7  Running
-frontend     react  react-native  next.js  vite  tailwind  bootstrap  expo     7/7  Running
-backend      node.js  express  spring-boot  mongodb  mysql  oracle             8/8  Running
-             firebase  prisma
-devops       github-actions  docker  azure  vercel                             4/4  Running
+<code>~/stack/languages</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,java,py,c,cpp,php&theme=dark" alt="JavaScript, TypeScript, Java, Python, C, C++, PHP" />
 
-26/26 pods running · 0 restarts
-```
+<br/><br/>
 
-```yaml
-slo:
-  objective: learn something new every day
-  target: 99.9%
-  status: within budget ✅
-on_call: available for freelance work
-```
+<code>~/stack/frontend-and-mobile</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,bootstrap&theme=dark" alt="React, Next.js, Vite, Tailwind CSS, Bootstrap" /><br/>
+<img src="https://img.shields.io/badge/React_Native-0b0f14?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Expo-0b0f14?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+
+<br/><br/>
+
+<code>~/stack/backend-and-databases</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase,prisma&theme=dark" alt="Node.js, Express, Spring Boot, MongoDB, MySQL, Firebase, Prisma" /><br/>
+<img src="https://img.shields.io/badge/Oracle-0b0f14?style=for-the-badge&logoColor=white" alt="Oracle" />
+
+<br/><br/>
+
+<code>~/stack/devops-and-observability</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=githubactions,docker,azure,vercel&theme=dark" alt="GitHub Actions, Docker, Azure, Vercel" />
+
+</div>
+
+<br/>
 
 <div align="center">
 
